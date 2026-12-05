@@ -1,14 +1,11 @@
-## Welcome to my GitHub profile!
+I like exploring what's scientifically and creatively possible with technology.
 
-I am an Artificial Intelligence scholar with a passion for challenges.
+### Current interests
 
-Topics covered by my projects:
-- AI & Deep Reinforcement Learning
-- Hybrid Quantum-Classical Algorithms
-- Algorithmic Trading
-- DeFi/Blockchain Development & Cybersecurity
-- Game Development
+- Physics of machine learning
+- Deep learning and reinforcement learning
+- Generative AI
+- Computational geometry and numerical optimization
+- Game development
 
-Some of my past DRL projects are available on [HuggingFace](https://huggingface.co/0xC4LL3).
-
-Feel free to reach out if you'd like to discuss a project or collaboration :)
+Always happy to discuss interesting projects and ideas.
